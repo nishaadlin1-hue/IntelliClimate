@@ -1,22 +1,41 @@
-# Smart Security System with Environmental Monitoring
+# IntelliClimate Monitoring System
 
-A comprehensive smart security and monitoring system using ESP32 and ESP RainMaker. This project provides intelligent access control, environmental monitoring, and automated security responses. You can control and monitor it via voice assistants or mobile app.
+A comprehensive IoT-based environment monitoring system built on ESP32-C3 with temperature/humidity sensing, OLED display, alert system, and cloud integration via ESP RainMaker.
+
+## Key Applications:
+- Smart home climate monitoring
+- Server room/IT infrastructure monitoring
+- Greenhouse/agriculture environment control
+- Laboratory/storage facility monitoring
+- Industrial environment sensing
 
 ## Features
+1. Sensor Monitoring
+- Real-time temperature & humidity sensing using DHT22
+- High accuracy: ±0.5°C temperature, ±2-5% humidity
+- Automatic sensor readings every 10 seconds
 
-- Keypad-based access control with PIN authentication
-- Automatic security alerts on multiple failed attempts
-- Temperature and humidity monitoring with environmental awareness
-- Voice assistant integration (Alexa / Google Assistant)
-- OTA firmware updates for seamless maintenance
-- Multi-level alert system with visual and cloud notifications
-- Smart lighting integration with automated responses
-- Built with FreeRTOS for reliable multitasking
-- Real-time security status via ESP RainMaker cloud
+2. Display Interface
+- SSD1306 OLED display (128x64) for local monitoring
+- Shows temperature, humidity, and system status
+- Real-time alarm notifications
 
-## Components Used
+3. Alert System
+- Configurable temperature thresholds (20°C - 35°C)
+- Configurable humidity thresholds (30% - 90%)
+- Visual alerts: Red LED blinking during alarms
+- Audible alerts: Buzzer patterns for different conditions
+- Green LED indicates normal operation
 
-- ESP32-WROOM-32 Development Board
-- 4x4 Matrix Keypad for secure access control
-- DHT11 Sensor for temperature and humidity monitoring
-- LED Indicators for system status and alarms
+4. Cloud Integration
+- ESP RainMaker for IoT cloud connectivity
+- Remote monitoring via RainMaker mobile app
+- Real-time data streaming to cloud
+- Remote control of LEDs and buzzer
+- OTA (Over-the-Air) updates support
+
+5. Advanced Features
+- Manual override capability via RainMaker
+- Scheduled monitoring and alerts
+- Data insights and logging via ESP Insights
+- WiFi provisioning with QR code/Bluetooth
